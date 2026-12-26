@@ -23,6 +23,7 @@ Or copy a skill folder by hand into your agent's skills directory, for example `
 | Skill | What it does |
 | --- | --- |
 | [`no-ai-design-slop`](skills/no-ai-design-slop/SKILL.md) | Design rules that keep generated UI and marketing pages away from common AI design-slop patterns. |
+| [`ux-ui-craft-details`](skills/ux-ui-craft-details/SKILL.md) | 25 UX/UI micro-interaction and polish details (safe triangle, concentric corners, tabular nums, optimistic UI, motion craft). |
 | [`affectui`](skills/affectui/SKILL.md) | Use affectUI's React components and screens for AI products. |
 | [`arc`](skills/arc/SKILL.md) | Build and review React interfaces with the Arc UI library (uiarc.dev). |
 | [`beui`](skills/beui/SKILL.md) | Pick and install beUI animated React components through its public MCP or shadcn registry. |
